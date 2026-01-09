@@ -6,6 +6,7 @@
 #include "CoreMinimal.h"
 #include "Factories/PCGExInstancedFactory.h"
 #include "Factories/PCGExOperation.h"
+#include "Data/PCGExPointIO.h"
 #include "Core/PCGExOpStats.h"
 
 #include "PCGExSmoothingInstancedFactory.generated.h"
@@ -25,7 +26,7 @@ class PCGEXELEMENTSPATHS_API FPCGExSmoothingOperation : public FPCGExOperation
 	friend class PCGExSmooth::FProcessor;
 
 public:
-	virtual void SmoothSingle(const int32 TargetIndex, const double Smoothing, const double Influence, TArray<PCGEx::FOpStats>& Trackers)
+	virtual void SmoothSingle(const int32 TargetIndex, const double Smoothing, const double Influence, TArray<PCGEx::FOpStats> &Trackers)
 	{
 	}
 
@@ -36,7 +37,7 @@ protected:
 };
 
 /**
- * 
+ *
  */
 UCLASS(Abstract)
 class PCGEXELEMENTSPATHS_API UPCGExSmoothingInstancedFactory : public UPCGExInstancedFactory
